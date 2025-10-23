@@ -5,3 +5,9 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
+# yolo
+yolov8s.pt
+
+# videos
+*.mp4
